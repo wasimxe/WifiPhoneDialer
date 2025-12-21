@@ -1,0 +1,1 @@
+User requests call → Your phone dials → Audio streams via WebRTC to user's device (they talk directly)
