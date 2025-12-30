@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.wifiphonedialer.server-mergeDebugResources-37:/layout/activity_main.xml",
+        "source": "com.wifiphonedialer.server-main-40:/layout/activity_main.xml"
+    }
+]

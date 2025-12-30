@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvServerStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No server found"
+        android:padding="8dp"
+        android:background="#E0E0E0"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvConnectionStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Not connected"
+        android:padding="8dp"
+        android:background="#F5F5F5"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search contacts"
+        android:padding="12dp"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvContacts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#FAFAFA">
+
+        <EditText
+            android:id="@+id/etDialNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter number"
+            android:inputType="phone"
+            android:textSize="20sp"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="5">
+
+            <Button android:id="@+id/btn1" style="@style/DialButton" android:text="1" />
+            <Button android:id="@+id/btn2" style="@style/DialButton" android:text="2" />
+            <Button android:id="@+id/btn3" style="@style/DialButton" android:text="3" />
+            <Button android:id="@+id/btn4" style="@style/DialButton" android:text="4" />
+            <Button android:id="@+id/btn5" style="@style/DialButton" android:text="5" />
+            <Button android:id="@+id/btn6" style="@style/DialButton" android:text="6" />
+            <Button android:id="@+id/btn7" style="@style/DialButton" android:text="7" />
+            <Button android:id="@+id/btn8" style="@style/DialButton" android:text="8" />
+            <Button android:id="@+id/btn9" style="@style/DialButton" android:text="9" />
+            <Button android:id="@+id/btnStar" style="@style/DialButton" android:text="*" />
+            <Button android:id="@+id/btn0" style="@style/DialButton" android:text="0" />
+            <Button android:id="@+id/btnHash" style="@style/DialButton" android:text="#" />
+
+            <View android:layout_width="0dp" android:layout_height="0dp" />
+
+            <Button
+                android:id="@+id/btnCall"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="Call"
+                android:textSize="18sp"
+                android:backgroundTint="#4CAF50" />
+
+            <Button
+                android:id="@+id/btnBackspace"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:text="⌫"
+                android:textSize="20sp" />
+
+        </GridLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

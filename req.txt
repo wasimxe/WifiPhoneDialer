@@ -1,1 +1,2 @@
 User requests call → Your phone dials → Audio streams via WebRTC to user's device (they talk directly)
+it should work at lan if available else on wan like someone connect to mobile from canada and make phone call in pakistan locally

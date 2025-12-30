@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.wifiphonedialer.client-mergeDebugResources-36:/layout/item_contact.xml",
+        "source": "com.wifiphonedialer.client-main-39:/layout/item_contact.xml"
+    },
+    {
+        "merged": "com.wifiphonedialer.client-mergeDebugResources-36:/layout/activity_call.xml",
+        "source": "com.wifiphonedialer.client-main-39:/layout/activity_call.xml"
+    },
+    {
+        "merged": "com.wifiphonedialer.client-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.wifiphonedialer.client-main-39:/layout/activity_main.xml"
+    }
+]
