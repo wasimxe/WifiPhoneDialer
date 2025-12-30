@@ -1,0 +1,33 @@
+12-30 19:40:28.691 W/NotifHistoryProto( 1368): notification channel id (ServerServiceChannel) not found in string cache
+12-30 19:42:16.396 D/WebRTCEngine(30184): PeerConnectionFactory already initialized
+12-30 19:42:16.426 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:88)
+12-30 19:42:16.427 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:85)
+12-30 19:42:16.431 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService.broadcastServerStatus(ServerService.kt:222)
+12-30 19:42:16.431 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService.access$broadcastServerStatus(ServerService.kt:26)
+12-30 19:42:16.431 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:97)
+12-30 19:42:16.431 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:85)
+12-30 19:42:16.586 I/Telecom ( 1368): InCallController: Skipping binding to com.wifiphonedialer.server:com.wifiphonedialer.server.service.CallTrackingService, control: false, car-mode: false, ui: false: TSI.pC->CILH.sL->CILH.oQC->CM.sOCPA->CM.dSMCP->CM.dSPA->CM.pASP@BzM
+12-30 19:42:16.594 I/Telecom ( 1368): InCallController: Skipping binding to com.wifiphonedialer.server:com.wifiphonedialer.server.service.CallTrackingService, control: false, car-mode: false, ui: false: TSI.pC->CILH.sL->CILH.oQC->CM.sOCPA->CM.dSMCP->CM.dSPA->CM.pASP@BzM
+12-30 19:42:16.956 I/System.out(30184): WebRTC connection state: CONNECTING
+12-30 19:42:16.960 I/Telecom ( 1368): PhoneAccountRegistrar: getSimCallManager: SimCallManager for subId 2 queried, returning: null: NOCBIR.oR@Bzs
+12-30 19:42:16.960 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:152)
+12-30 19:42:16.960 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:150)
+12-30 19:42:16.965 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:152)
+12-30 19:42:16.965 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:150)
+12-30 19:42:16.975 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:152)
+12-30 19:42:16.975 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:150)
+12-30 19:42:17.013 I/Telecom ( 1368): PhoneAccountRegistrar: getSimCallManager: SimCallManager for subId 1 queried, returning: null: (...->CS.aCSA->H.CS.aCSA)->CSW.qRCS(cap)@E-E-Bz0
+12-30 19:42:17.022 I/Telecom ( 1368): PhoneAccountRegistrar: getSimCallManager: SimCallManager for subId 2 queried, returning: null: (...->CS.aCSA->H.CS.aCSA)->CSW.qRCS(cap)@E-E-Bz0
+12-30 19:42:17.070 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:152)
+12-30 19:42:17.070 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:150)
+12-30 19:42:17.073 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:152)
+12-30 19:42:17.073 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:150)
+12-30 19:42:17.097 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:152)
+12-30 19:42:17.097 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:150)
+12-30 19:42:38.058 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:88)
+12-30 19:42:38.058 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:85)
+12-30 19:42:38.061 I/System.out(30184): WebRTC connection state: CLOSED
+12-30 19:42:38.113 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService.broadcastServerStatus(ServerService.kt:222)
+12-30 19:42:38.113 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService.access$broadcastServerStatus(ServerService.kt:26)
+12-30 19:42:38.113 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:114)
+12-30 19:42:38.113 W/System.err(30184): 	at com.wifiphonedialer.server.service.ServerService$setupCallManager$1$1.emit(ServerService.kt:85)

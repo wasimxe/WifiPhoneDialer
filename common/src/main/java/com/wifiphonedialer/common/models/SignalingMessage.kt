@@ -45,6 +45,17 @@ sealed class SignalingMessage {
         val reason: String? = null
     ) : SignalingMessage()
 
+    data class IncomingCall(
+        override val type: String = "INCOMING_CALL",
+        val phoneNumber: String
+    ) : SignalingMessage()
+
+    data class ServerStatus(
+        override val type: String = "SERVER_STATUS",
+        val busy: Boolean,
+        val message: String
+    ) : SignalingMessage()
+
     data class ServerInfo(
         override val type: String = "SERVER_INFO",
         val serverName: String,
@@ -66,6 +77,8 @@ sealed class SignalingMessage {
                     "ANSWER" -> gson.fromJson(json, Answer::class.java)
                     "ICE_CANDIDATE" -> gson.fromJson(json, IceCandidate::class.java)
                     "HANG_UP" -> gson.fromJson(json, HangUp::class.java)
+                    "INCOMING_CALL" -> gson.fromJson(json, IncomingCall::class.java)
+                    "SERVER_STATUS" -> gson.fromJson(json, ServerStatus::class.java)
                     "SERVER_INFO" -> gson.fromJson(json, ServerInfo::class.java)
                     else -> null
                 }

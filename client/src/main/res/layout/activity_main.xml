@@ -6,23 +6,64 @@
     android:orientation="vertical"
     tools:context=".MainActivity">
 
-    <TextView
-        android:id="@+id/tvServerStatus"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="No server found"
-        android:padding="8dp"
+        android:orientation="horizontal"
+        android:padding="6dp"
         android:background="#E0E0E0"
-        android:textSize="12sp" />
+        android:gravity="center_vertical">
+
+        <ProgressBar
+            android:id="@+id/pbConnecting"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginEnd="6dp"
+            android:visibility="gone"
+            style="?android:attr/progressBarStyleSmall"/>
+
+        <View
+            android:id="@+id/connectionIndicator"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/connection_indicator"/>
+
+        <TextView
+            android:id="@+id/tvServerStatus"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Searching for server..."
+            android:textSize="11sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnReconnect"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="Reconnect"
+            android:textSize="10sp"
+            android:visibility="gone"
+            android:padding="4dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"/>
+
+    </LinearLayout>
 
     <TextView
         android:id="@+id/tvConnectionStatus"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Not connected"
-        android:padding="8dp"
-        android:background="#F5F5F5"
-        android:textSize="12sp" />
+        android:layout_height="0dp"
+        android:text=""
+        android:visibility="gone"/>
+
+    <TextView
+        android:id="@+id/tvServerBusyStatus"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:text=""
+        android:visibility="gone"/>
 
     <EditText
         android:id="@+id/etSearch"
@@ -56,52 +97,19 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="Enter number"
-            android:inputType="phone"
+            android:inputType="number"
+            android:digits="0123456789+*#"
             android:textSize="20sp"
             android:padding="12dp"
             android:layout_marginBottom="8dp" />
 
-        <GridLayout
+        <Button
+            android:id="@+id/btnCall"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:columnCount="3"
-            android:rowCount="5">
-
-            <Button android:id="@+id/btn1" style="@style/DialButton" android:text="1" />
-            <Button android:id="@+id/btn2" style="@style/DialButton" android:text="2" />
-            <Button android:id="@+id/btn3" style="@style/DialButton" android:text="3" />
-            <Button android:id="@+id/btn4" style="@style/DialButton" android:text="4" />
-            <Button android:id="@+id/btn5" style="@style/DialButton" android:text="5" />
-            <Button android:id="@+id/btn6" style="@style/DialButton" android:text="6" />
-            <Button android:id="@+id/btn7" style="@style/DialButton" android:text="7" />
-            <Button android:id="@+id/btn8" style="@style/DialButton" android:text="8" />
-            <Button android:id="@+id/btn9" style="@style/DialButton" android:text="9" />
-            <Button android:id="@+id/btnStar" style="@style/DialButton" android:text="*" />
-            <Button android:id="@+id/btn0" style="@style/DialButton" android:text="0" />
-            <Button android:id="@+id/btnHash" style="@style/DialButton" android:text="#" />
-
-            <View android:layout_width="0dp" android:layout_height="0dp" />
-
-            <Button
-                android:id="@+id/btnCall"
-                android:layout_width="0dp"
-                android:layout_height="60dp"
-                android:layout_columnWeight="1"
-                android:layout_margin="4dp"
-                android:text="Call"
-                android:textSize="18sp"
-                android:backgroundTint="#4CAF50" />
-
-            <Button
-                android:id="@+id/btnBackspace"
-                android:layout_width="0dp"
-                android:layout_height="60dp"
-                android:layout_columnWeight="1"
-                android:layout_margin="4dp"
-                android:text="⌫"
-                android:textSize="20sp" />
-
-        </GridLayout>
+            android:layout_height="60dp"
+            android:text="Call"
+            android:textSize="18sp"
+            android:backgroundTint="#4CAF50" />
 
     </LinearLayout>
 

@@ -2,7 +2,7 @@ package com.wifiphonedialer.common
 
 object Constants {
     // Network Configuration
-    const val DEFAULT_SIGNALING_PORT = 8080
+    const val DEFAULT_SIGNALING_PORT = 5128
     const val MDNS_SERVICE_TYPE = "_wifidialer._tcp."
     const val MDNS_SERVICE_NAME = "WifiPhoneDialer"
 
@@ -17,4 +17,7 @@ object Constants {
     // Connection Timeout
     const val CONNECTION_TIMEOUT_MS = 10000L
     const val CALL_TIMEOUT_MS = 30000L
+
+    // IP Scanning
+    const val IP_SCAN_TIMEOUT_MS = 100L
 }

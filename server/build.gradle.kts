@@ -62,8 +62,9 @@ dependencies {
     // WebRTC
     implementation("io.getstream:stream-webrtc-android:1.1.0")
 
-    // WebSocket
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    // WebSocket Server
+    implementation("org.nanohttpd:nanohttpd:2.3.1")
+    implementation("org.nanohttpd:nanohttpd-websocket:2.3.1")
 
     // Gson
     implementation("com.google.code.gson:gson:2.10.1")

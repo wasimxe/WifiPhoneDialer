@@ -1,0 +1,6 @@
+id=hotspot_during_calls
+name=Keep Hotspot During Calls
+version=1.0
+versionCode=1
+author=WifiPhoneDialer
+description=Prevents Android from disabling WiFi hotspot during voice calls

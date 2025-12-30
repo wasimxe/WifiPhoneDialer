@@ -25,6 +25,22 @@ class CallManager(private val context: Context) {
     private var currentCall: Call? = null
     private val audioManager: AudioManager =
         context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
+    private val phoneStateMonitor: PhoneStateMonitor = PhoneStateMonitor(context)
+
+    init {
+        phoneStateMonitor.onCallStateChanged = { newState ->
+            android.util.Log.d("CallManager", "Phone state changed to: $newState")
+            // Only update if we have an active call
+            if (_currentNumber.value != null) {
+                _callState.value = newState
+                if (newState == CallState.DISCONNECTED) {
+                    _currentNumber.value = null
+                    enableSpeaker(false)
+                }
+            }
+        }
+        phoneStateMonitor.startMonitoring()
+    }
 
     private val callCallback = object : Call.Callback() {
         override fun onStateChanged(call: Call?, state: Int) {
@@ -99,5 +115,9 @@ class CallManager(private val context: Context) {
 
     fun isBusy(): Boolean {
         return _callState.value !in listOf(CallState.IDLE, CallState.DISCONNECTED, CallState.FAILED)
+    }
+
+    fun release() {
+        phoneStateMonitor.stopMonitoring()
     }
 }

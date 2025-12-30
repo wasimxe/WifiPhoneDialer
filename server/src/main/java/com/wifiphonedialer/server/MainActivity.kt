@@ -82,6 +82,15 @@ class MainActivity : AppCompatActivity() {
             serverService?.stopServer()
             Toast.makeText(this, "Server stopped", Toast.LENGTH_SHORT).show()
         }
+
+        binding.rgForwardingMode.setOnCheckedChangeListener { _, checkedId ->
+            val forwardingMode = when (checkedId) {
+                R.id.rbSimForward -> "SIM_FORWARD"
+                R.id.rbClientForward -> "CLIENT_FORWARD"
+                else -> "SIM_FORWARD"
+            }
+            serverService?.setForwardingMode(forwardingMode)
+        }
     }
 
     private fun bindService() {
@@ -91,6 +100,9 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun observeService() {
+        // Auto-start server when service is bound
+        serverService?.startServer()
+
         serverService?.let { service ->
             lifecycleScope.launch {
                 service.isServerRunning.collect { isRunning ->
@@ -105,8 +117,15 @@ class MainActivity : AppCompatActivity() {
             }
 
             lifecycleScope.launch {
-                service.connectedClients.collect { count ->
-                    binding.tvConnectedClients.text = "Connected clients: $count"
+                service.connectedClients.collect { clients ->
+                    if (clients.isEmpty()) {
+                        binding.tvConnectedClients.text = "Connected clients: 0"
+                    } else {
+                        val clientInfo = clients.entries.joinToString("\n") { (id, ip) ->
+                            "• $ip"
+                        }
+                        binding.tvConnectedClients.text = "Connected clients: ${clients.size}\n$clientInfo"
+                    }
                 }
             }
         }

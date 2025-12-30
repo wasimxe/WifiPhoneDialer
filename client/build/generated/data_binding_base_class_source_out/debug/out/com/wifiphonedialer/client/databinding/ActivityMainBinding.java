@@ -7,6 +7,7 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -23,46 +24,13 @@ public final class ActivityMainBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
-  public final Button btn0;
-
-  @NonNull
-  public final Button btn1;
-
-  @NonNull
-  public final Button btn2;
-
-  @NonNull
-  public final Button btn3;
-
-  @NonNull
-  public final Button btn4;
-
-  @NonNull
-  public final Button btn5;
-
-  @NonNull
-  public final Button btn6;
-
-  @NonNull
-  public final Button btn7;
-
-  @NonNull
-  public final Button btn8;
-
-  @NonNull
-  public final Button btn9;
-
-  @NonNull
-  public final Button btnBackspace;
-
-  @NonNull
   public final Button btnCall;
 
   @NonNull
-  public final Button btnHash;
+  public final Button btnReconnect;
 
   @NonNull
-  public final Button btnStar;
+  public final View connectionIndicator;
 
   @NonNull
   public final EditText etDialNumber;
@@ -71,40 +39,35 @@ public final class ActivityMainBinding implements ViewBinding {
   public final EditText etSearch;
 
   @NonNull
+  public final ProgressBar pbConnecting;
+
+  @NonNull
   public final RecyclerView rvContacts;
 
   @NonNull
   public final TextView tvConnectionStatus;
 
   @NonNull
+  public final TextView tvServerBusyStatus;
+
+  @NonNull
   public final TextView tvServerStatus;
 
-  private ActivityMainBinding(@NonNull LinearLayout rootView, @NonNull Button btn0,
-      @NonNull Button btn1, @NonNull Button btn2, @NonNull Button btn3, @NonNull Button btn4,
-      @NonNull Button btn5, @NonNull Button btn6, @NonNull Button btn7, @NonNull Button btn8,
-      @NonNull Button btn9, @NonNull Button btnBackspace, @NonNull Button btnCall,
-      @NonNull Button btnHash, @NonNull Button btnStar, @NonNull EditText etDialNumber,
-      @NonNull EditText etSearch, @NonNull RecyclerView rvContacts,
-      @NonNull TextView tvConnectionStatus, @NonNull TextView tvServerStatus) {
+  private ActivityMainBinding(@NonNull LinearLayout rootView, @NonNull Button btnCall,
+      @NonNull Button btnReconnect, @NonNull View connectionIndicator,
+      @NonNull EditText etDialNumber, @NonNull EditText etSearch, @NonNull ProgressBar pbConnecting,
+      @NonNull RecyclerView rvContacts, @NonNull TextView tvConnectionStatus,
+      @NonNull TextView tvServerBusyStatus, @NonNull TextView tvServerStatus) {
     this.rootView = rootView;
-    this.btn0 = btn0;
-    this.btn1 = btn1;
-    this.btn2 = btn2;
-    this.btn3 = btn3;
-    this.btn4 = btn4;
-    this.btn5 = btn5;
-    this.btn6 = btn6;
-    this.btn7 = btn7;
-    this.btn8 = btn8;
-    this.btn9 = btn9;
-    this.btnBackspace = btnBackspace;
     this.btnCall = btnCall;
-    this.btnHash = btnHash;
-    this.btnStar = btnStar;
+    this.btnReconnect = btnReconnect;
+    this.connectionIndicator = connectionIndicator;
     this.etDialNumber = etDialNumber;
     this.etSearch = etSearch;
+    this.pbConnecting = pbConnecting;
     this.rvContacts = rvContacts;
     this.tvConnectionStatus = tvConnectionStatus;
+    this.tvServerBusyStatus = tvServerBusyStatus;
     this.tvServerStatus = tvServerStatus;
   }
 
@@ -135,87 +98,21 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.btn0;
-      Button btn0 = ViewBindings.findChildViewById(rootView, id);
-      if (btn0 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn1;
-      Button btn1 = ViewBindings.findChildViewById(rootView, id);
-      if (btn1 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn2;
-      Button btn2 = ViewBindings.findChildViewById(rootView, id);
-      if (btn2 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn3;
-      Button btn3 = ViewBindings.findChildViewById(rootView, id);
-      if (btn3 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn4;
-      Button btn4 = ViewBindings.findChildViewById(rootView, id);
-      if (btn4 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn5;
-      Button btn5 = ViewBindings.findChildViewById(rootView, id);
-      if (btn5 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn6;
-      Button btn6 = ViewBindings.findChildViewById(rootView, id);
-      if (btn6 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn7;
-      Button btn7 = ViewBindings.findChildViewById(rootView, id);
-      if (btn7 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn8;
-      Button btn8 = ViewBindings.findChildViewById(rootView, id);
-      if (btn8 == null) {
-        break missingId;
-      }
-
-      id = R.id.btn9;
-      Button btn9 = ViewBindings.findChildViewById(rootView, id);
-      if (btn9 == null) {
-        break missingId;
-      }
-
-      id = R.id.btnBackspace;
-      Button btnBackspace = ViewBindings.findChildViewById(rootView, id);
-      if (btnBackspace == null) {
-        break missingId;
-      }
-
       id = R.id.btnCall;
       Button btnCall = ViewBindings.findChildViewById(rootView, id);
       if (btnCall == null) {
         break missingId;
       }
 
-      id = R.id.btnHash;
-      Button btnHash = ViewBindings.findChildViewById(rootView, id);
-      if (btnHash == null) {
+      id = R.id.btnReconnect;
+      Button btnReconnect = ViewBindings.findChildViewById(rootView, id);
+      if (btnReconnect == null) {
         break missingId;
       }
 
-      id = R.id.btnStar;
-      Button btnStar = ViewBindings.findChildViewById(rootView, id);
-      if (btnStar == null) {
+      id = R.id.connectionIndicator;
+      View connectionIndicator = ViewBindings.findChildViewById(rootView, id);
+      if (connectionIndicator == null) {
         break missingId;
       }
 
@@ -231,6 +128,12 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.pbConnecting;
+      ProgressBar pbConnecting = ViewBindings.findChildViewById(rootView, id);
+      if (pbConnecting == null) {
+        break missingId;
+      }
+
       id = R.id.rvContacts;
       RecyclerView rvContacts = ViewBindings.findChildViewById(rootView, id);
       if (rvContacts == null) {
@@ -243,15 +146,21 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvServerBusyStatus;
+      TextView tvServerBusyStatus = ViewBindings.findChildViewById(rootView, id);
+      if (tvServerBusyStatus == null) {
+        break missingId;
+      }
+
       id = R.id.tvServerStatus;
       TextView tvServerStatus = ViewBindings.findChildViewById(rootView, id);
       if (tvServerStatus == null) {
         break missingId;
       }
 
-      return new ActivityMainBinding((LinearLayout) rootView, btn0, btn1, btn2, btn3, btn4, btn5,
-          btn6, btn7, btn8, btn9, btnBackspace, btnCall, btnHash, btnStar, etDialNumber, etSearch,
-          rvContacts, tvConnectionStatus, tvServerStatus);
+      return new ActivityMainBinding((LinearLayout) rootView, btnCall, btnReconnect,
+          connectionIndicator, etDialNumber, etSearch, pbConnecting, rvContacts, tvConnectionStatus,
+          tvServerBusyStatus, tvServerStatus);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

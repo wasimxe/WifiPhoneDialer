@@ -6,6 +6,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.LinearLayout;
+import android.widget.RadioButton;
+import android.widget.RadioGroup;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -27,6 +29,15 @@ public final class ActivityMainBinding implements ViewBinding {
   public final Button btnStopServer;
 
   @NonNull
+  public final RadioButton rbClientForward;
+
+  @NonNull
+  public final RadioButton rbSimForward;
+
+  @NonNull
+  public final RadioGroup rgForwardingMode;
+
+  @NonNull
   public final TextView tvCallStatus;
 
   @NonNull
@@ -36,11 +47,16 @@ public final class ActivityMainBinding implements ViewBinding {
   public final TextView tvServerStatus;
 
   private ActivityMainBinding(@NonNull LinearLayout rootView, @NonNull Button btnStartServer,
-      @NonNull Button btnStopServer, @NonNull TextView tvCallStatus,
-      @NonNull TextView tvConnectedClients, @NonNull TextView tvServerStatus) {
+      @NonNull Button btnStopServer, @NonNull RadioButton rbClientForward,
+      @NonNull RadioButton rbSimForward, @NonNull RadioGroup rgForwardingMode,
+      @NonNull TextView tvCallStatus, @NonNull TextView tvConnectedClients,
+      @NonNull TextView tvServerStatus) {
     this.rootView = rootView;
     this.btnStartServer = btnStartServer;
     this.btnStopServer = btnStopServer;
+    this.rbClientForward = rbClientForward;
+    this.rbSimForward = rbSimForward;
+    this.rgForwardingMode = rgForwardingMode;
     this.tvCallStatus = tvCallStatus;
     this.tvConnectedClients = tvConnectedClients;
     this.tvServerStatus = tvServerStatus;
@@ -85,6 +101,24 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.rbClientForward;
+      RadioButton rbClientForward = ViewBindings.findChildViewById(rootView, id);
+      if (rbClientForward == null) {
+        break missingId;
+      }
+
+      id = R.id.rbSimForward;
+      RadioButton rbSimForward = ViewBindings.findChildViewById(rootView, id);
+      if (rbSimForward == null) {
+        break missingId;
+      }
+
+      id = R.id.rgForwardingMode;
+      RadioGroup rgForwardingMode = ViewBindings.findChildViewById(rootView, id);
+      if (rgForwardingMode == null) {
+        break missingId;
+      }
+
       id = R.id.tvCallStatus;
       TextView tvCallStatus = ViewBindings.findChildViewById(rootView, id);
       if (tvCallStatus == null) {
@@ -104,7 +138,8 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((LinearLayout) rootView, btnStartServer, btnStopServer,
-          tvCallStatus, tvConnectedClients, tvServerStatus);
+          rbClientForward, rbSimForward, rgForwardingMode, tvCallStatus, tvConnectedClients,
+          tvServerStatus);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

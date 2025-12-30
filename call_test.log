@@ -1,0 +1,28 @@
+--------- beginning of kernel
+--------- beginning of main
+--------- beginning of system
+--------- beginning of crash
+12-30 20:43:48.199  2013  2013 D ServerService: Call state changed to: DIALING
+12-30 20:43:48.202  2013  2013 D ServerService: Sending CallStateUpdate to client 1767109424492: DIALING
+12-30 20:43:48.205  2013  2013 D ServerService: CallStateUpdate sent successfully
+12-30 20:43:48.205  2013  2013 D ServerService: Call in progress state: DIALING
+12-30 20:44:10.930  2013  2013 D ServerService: Call state changed to: DISCONNECTED
+12-30 20:44:10.933  2013  2013 D ServerService: Sending CallStateUpdate to client 1767109424492: DISCONNECTED
+12-30 20:44:10.935  2013  2013 D ServerService: CallStateUpdate sent successfully
+12-30 20:44:10.936  2013  2013 D ServerService: Call ended state: DISCONNECTED
+12-30 20:48:22.322 11178 11178 D ServerService: Call state changed to: IDLE
+12-30 20:48:22.322 11178 11178 W ServerService: No currentClientId, cannot send CallStateUpdate
+12-30 20:48:22.322 11178 11178 D ServerService: Other call state: IDLE
+12-30 20:50:45.601 11178 11178 D ServerService: Call state changed to: DIALING
+12-30 20:50:45.607 11178 11178 D ServerService: Sending CallStateUpdate to client 1767109843516: DIALING
+12-30 20:50:45.615 11178 11178 D ServerService: CallStateUpdate sent successfully
+12-30 20:50:45.615 11178 11178 D ServerService: Call in progress state: DIALING
+12-30 20:50:46.600 11178 11178 D ServerService: Call state changed to: ACTIVE
+12-30 20:50:46.604 11178 11178 D ServerService: Sending CallStateUpdate to client 1767109843516: ACTIVE
+12-30 20:50:46.608 11178 11178 D ServerService: CallStateUpdate sent successfully
+12-30 20:50:46.608 11178 11178 D ServerService: Call in progress state: ACTIVE
+12-30 20:50:46.611 11178 11178 D ServerService: Starting audio capture and playback
+12-30 20:50:58.494 11178 11178 D ServerService: Call state changed to: DISCONNECTED
+12-30 20:50:58.497 11178 11178 D ServerService: Sending CallStateUpdate to client 1767109843516: DISCONNECTED
+12-30 20:50:58.500 11178 11178 D ServerService: CallStateUpdate sent successfully
+12-30 20:50:58.500 11178 11178 D ServerService: Call ended state: DISCONNECTED

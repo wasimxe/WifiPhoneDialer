@@ -1,0 +1,6 @@
+--------- beginning of kernel
+--------- beginning of system
+--------- beginning of crash
+--------- beginning of main
+12-30 19:15:09.571 D/WebRTCEngine(30182): Initializing PeerConnectionFactory...
+12-30 19:15:09.814 D/WebRTCEngine(30182): PeerConnectionFactory initialized successfully

@@ -16,6 +16,7 @@ class WebRTCEngine(private val context: Context) {
     private var peerConnectionFactory: PeerConnectionFactory? = null
     private var audioSource: AudioSource? = null
     private var localAudioTrack: AudioTrack? = null
+    private var isFactoryInitialized = false
 
     private val _iceCandidates = MutableSharedFlow<IceCandidate>()
     val iceCandidates: SharedFlow<IceCandidate> = _iceCandidates.asSharedFlow()
@@ -31,39 +32,68 @@ class WebRTCEngine(private val context: Context) {
     }
 
     private fun initializePeerConnectionFactory() {
-        val options = PeerConnectionFactory.InitializationOptions.builder(context)
-            .setEnableInternalTracer(true)
-            .createInitializationOptions()
+        if (isFactoryInitialized && peerConnectionFactory != null) {
+            android.util.Log.d("WebRTCEngine", "PeerConnectionFactory already initialized")
+            return
+        }
 
-        PeerConnectionFactory.initialize(options)
+        try {
+            android.util.Log.d("WebRTCEngine", "Initializing PeerConnectionFactory...")
+            val options = PeerConnectionFactory.InitializationOptions.builder(context)
+                .setEnableInternalTracer(true)
+                .createInitializationOptions()
 
-        val encoderFactory = DefaultVideoEncoderFactory(
-            EglBase.create().eglBaseContext,
-            true,
-            true
-        )
+            PeerConnectionFactory.initialize(options)
 
-        val decoderFactory = DefaultVideoDecoderFactory(EglBase.create().eglBaseContext)
+            val encoderFactory = DefaultVideoEncoderFactory(
+                EglBase.create().eglBaseContext,
+                true,
+                true
+            )
 
-        peerConnectionFactory = PeerConnectionFactory.builder()
-            .setVideoEncoderFactory(encoderFactory)
-            .setVideoDecoderFactory(decoderFactory)
-            .setOptions(PeerConnectionFactory.Options().apply {
-                disableEncryption = false
-                disableNetworkMonitor = false
-            })
-            .createPeerConnectionFactory()
+            val decoderFactory = DefaultVideoDecoderFactory(EglBase.create().eglBaseContext)
+
+            peerConnectionFactory = PeerConnectionFactory.builder()
+                .setVideoEncoderFactory(encoderFactory)
+                .setVideoDecoderFactory(decoderFactory)
+                .setOptions(PeerConnectionFactory.Options().apply {
+                    disableEncryption = false
+                    disableNetworkMonitor = false
+                })
+                .createPeerConnectionFactory()
+
+            isFactoryInitialized = true
+            android.util.Log.d("WebRTCEngine", "PeerConnectionFactory initialized successfully")
+        } catch (e: Exception) {
+            android.util.Log.e("WebRTCEngine", "Failed to initialize PeerConnectionFactory", e)
+        }
     }
 
     fun createPeerConnection(onConnectionStateChange: (PeerConnection.PeerConnectionState) -> Unit) {
+        // Reinitialize factory if it was disposed
+        initializePeerConnectionFactory()
+
+        if (peerConnectionFactory == null) {
+            android.util.Log.e("WebRTCEngine", "PeerConnectionFactory is null, cannot create connection")
+            return
+        }
+
+        // Dispose old peer connection if exists
+        peerConnection?.dispose()
+        peerConnection = null
+
         val iceServers = listOf(
-            PeerConnection.IceServer.builder(Constants.STUN_SERVER).createIceServer()
+            PeerConnection.IceServer.builder("stun:stun.l.google.com:19302").createIceServer(),
+            PeerConnection.IceServer.builder("stun:stun1.l.google.com:19302").createIceServer(),
+            PeerConnection.IceServer.builder("stun:stun2.l.google.com:19302").createIceServer(),
+            PeerConnection.IceServer.builder("stun:stun.stunprotocol.org:3478").createIceServer()
         )
 
         val rtcConfig = PeerConnection.RTCConfiguration(iceServers).apply {
             sdpSemantics = PeerConnection.SdpSemantics.UNIFIED_PLAN
             continualGatheringPolicy = PeerConnection.ContinualGatheringPolicy.GATHER_CONTINUALLY
             tcpCandidatePolicy = PeerConnection.TcpCandidatePolicy.ENABLED
+            iceTransportsType = PeerConnection.IceTransportsType.ALL
         }
 
         val observer = object : PeerConnection.Observer {
@@ -123,9 +153,10 @@ class WebRTCEngine(private val context: Context) {
         audioSource = peerConnectionFactory?.createAudioSource(audioConstraints)
         localAudioTrack = peerConnectionFactory?.createAudioTrack("audio_track", audioSource)
 
-        val stream = peerConnectionFactory?.createLocalMediaStream("local_stream")
-        stream?.addTrack(localAudioTrack)
-        peerConnection?.addStream(stream)
+        // Use addTrack instead of addStream for Unified Plan
+        localAudioTrack?.let {
+            peerConnection?.addTrack(it, listOf("audio_stream"))
+        }
     }
 
     fun createOffer() {
@@ -193,8 +224,15 @@ class WebRTCEngine(private val context: Context) {
 
     fun dispose() {
         localAudioTrack?.dispose()
+        localAudioTrack = null
+
         audioSource?.dispose()
+        audioSource = null
+
         peerConnection?.dispose()
-        peerConnectionFactory?.dispose()
+        peerConnection = null
+
+        // DON'T dispose factory - keep it for next call
+        // peerConnectionFactory?.dispose()
     }
 }

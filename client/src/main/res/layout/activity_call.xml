@@ -28,7 +28,47 @@
             android:layout_height="wrap_content"
             android:text="Connecting..."
             android:textColor="@android:color/white"
-            android:textSize="18sp" />
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvCallTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="#4CAF50"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llCallControls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="120dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnMute"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:text="🔇"
+            android:textSize="24sp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#424242" />
+
+        <Button
+            android:id="@+id/btnSpeaker"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:text="🔊"
+            android:textSize="24sp"
+            android:layout_margin="8dp"
+            android:backgroundTint="#424242" />
 
     </LinearLayout>
 

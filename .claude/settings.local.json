@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(adb -s 9419974d0405 shell:*)",
+      "Bash(adb:*)"
+    ]
+  }
+}

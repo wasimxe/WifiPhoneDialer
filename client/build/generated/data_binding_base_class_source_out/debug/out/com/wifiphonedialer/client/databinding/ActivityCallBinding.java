@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.LinearLayout;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -24,16 +25,34 @@ public final class ActivityCallBinding implements ViewBinding {
   public final Button btnHangUp;
 
   @NonNull
+  public final Button btnMute;
+
+  @NonNull
+  public final Button btnSpeaker;
+
+  @NonNull
+  public final LinearLayout llCallControls;
+
+  @NonNull
   public final TextView tvCallStatus;
+
+  @NonNull
+  public final TextView tvCallTimer;
 
   @NonNull
   public final TextView tvPhoneNumber;
 
   private ActivityCallBinding(@NonNull RelativeLayout rootView, @NonNull Button btnHangUp,
-      @NonNull TextView tvCallStatus, @NonNull TextView tvPhoneNumber) {
+      @NonNull Button btnMute, @NonNull Button btnSpeaker, @NonNull LinearLayout llCallControls,
+      @NonNull TextView tvCallStatus, @NonNull TextView tvCallTimer,
+      @NonNull TextView tvPhoneNumber) {
     this.rootView = rootView;
     this.btnHangUp = btnHangUp;
+    this.btnMute = btnMute;
+    this.btnSpeaker = btnSpeaker;
+    this.llCallControls = llCallControls;
     this.tvCallStatus = tvCallStatus;
+    this.tvCallTimer = tvCallTimer;
     this.tvPhoneNumber = tvPhoneNumber;
   }
 
@@ -70,9 +89,33 @@ public final class ActivityCallBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.btnMute;
+      Button btnMute = ViewBindings.findChildViewById(rootView, id);
+      if (btnMute == null) {
+        break missingId;
+      }
+
+      id = R.id.btnSpeaker;
+      Button btnSpeaker = ViewBindings.findChildViewById(rootView, id);
+      if (btnSpeaker == null) {
+        break missingId;
+      }
+
+      id = R.id.llCallControls;
+      LinearLayout llCallControls = ViewBindings.findChildViewById(rootView, id);
+      if (llCallControls == null) {
+        break missingId;
+      }
+
       id = R.id.tvCallStatus;
       TextView tvCallStatus = ViewBindings.findChildViewById(rootView, id);
       if (tvCallStatus == null) {
+        break missingId;
+      }
+
+      id = R.id.tvCallTimer;
+      TextView tvCallTimer = ViewBindings.findChildViewById(rootView, id);
+      if (tvCallTimer == null) {
         break missingId;
       }
 
@@ -82,8 +125,8 @@ public final class ActivityCallBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityCallBinding((RelativeLayout) rootView, btnHangUp, tvCallStatus,
-          tvPhoneNumber);
+      return new ActivityCallBinding((RelativeLayout) rootView, btnHangUp, btnMute, btnSpeaker,
+          llCallControls, tvCallStatus, tvCallTimer, tvPhoneNumber);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

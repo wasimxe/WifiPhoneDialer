@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-44:12
-INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-44:12
-INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-44:12
-INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-44:12
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-67:12
+INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-67:12
+INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-67:12
+INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:2:1-67:12
 MERGED from [com.guolindev.permissionx:permissionx:1.7.1] C:\Users\TanxeStudio\.gradle\caches\transforms-3\2fba30b1dfb0c020dbe2b6a63424806a\transformed\jetified-permissionx-1.7.1\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.databinding:viewbinding:8.2.0] C:\Users\TanxeStudio\.gradle\caches\transforms-3\b84f43d62ca81a8b38dea5fd323d8e45\transformed\jetified-viewbinding-8.2.0\AndroidManifest.xml:2:1-7:12
 MERGED from [:common] D:\workspace\android\Projects\WifiPhoneDialer\common\build\intermediates\merged_manifest\debug\AndroidManifest.xml:2:1-7:12
@@ -114,9 +114,13 @@ uses-permission#android.permission.WAKE_LOCK
 ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:15:5-68
 	android:name
 		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:15:22-65
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:16:5-81
+	android:name
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:16:22-78
 application
-ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:17:5-42:19
-INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:17:5-42:19
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:18:5-65:19
+INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:18:5-65:19
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\TanxeStudio\.gradle\caches\transforms-3\184958b59b0b0fbc0694ac3308e227ed\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.11.0] C:\Users\TanxeStudio\.gradle\caches\transforms-3\184958b59b0b0fbc0694ac3308e227ed\transformed\material-1.11.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\TanxeStudio\.gradle\caches\transforms-3\415b44dba470347148fe7836a27170ec\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -138,47 +142,85 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\TanxeStudio\.gradl
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] C:\Users\TanxeStudio\.gradle\caches\transforms-3\2ccd268e0ca2e1cd10ec650ac8067a3e\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:22:9-35
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:23:9-35
 	android:label
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:20:9-41
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:21:9-41
 	android:roundIcon
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:21:9-54
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:22:9-54
 	android:icon
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:19:9-43
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:20:9-43
 	android:allowBackup
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:18:9-35
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:19:9-35
 	android:theme
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:23:9-53
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:24:9-53
 	android:usesCleartextTraffic
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:24:9-44
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:25:9-44
 activity#com.wifiphonedialer.server.MainActivity
-ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:26:9-34:20
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:27:9-35:20
 	android:screenOrientation
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:29:13-49
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:30:13-49
 	android:exported
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:28:13-36
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:29:13-36
 	android:name
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:27:13-41
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:28:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:30:13-33:29
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:31:13-34:29
 action#android.intent.action.MAIN
-ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:31:17-69
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:32:17-69
 	android:name
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:31:25-66
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:32:25-66
 category#android.intent.category.LAUNCHER
-ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:32:17-77
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:33:17-77
 	android:name
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:32:27-74
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:33:27-74
 service#com.wifiphonedialer.server.service.ServerService
-ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:36:9-40:57
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:37:9-41:57
 	android:enabled
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:38:13-35
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:39:13-35
 	android:exported
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:39:13-37
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:40:13-37
 	android:foregroundServiceType
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:40:13-54
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:41:13-54
 	android:name
-		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:37:13-50
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:38:13-50
+service#com.wifiphonedialer.server.service.CallTrackingService
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:43:9-53:19
+	android:exported
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:46:13-36
+	android:permission
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:45:13-72
+	android:name
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:44:13-56
+meta-data#android.telecom.IN_CALL_SERVICE_UI
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:47:13-49:41
+	android:value
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:49:17-38
+	android:name
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:48:17-66
+intent-filter#action:name:android.telecom.InCallService
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:50:13-52:29
+action#android.telecom.InCallService
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:51:17-71
+	android:name
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:51:25-69
+receiver#com.wifiphonedialer.server.receiver.BootReceiver
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:55:9-63:20
+	android:enabled
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:57:13-35
+	android:exported
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:58:13-36
+	android:name
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:56:13-50
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.QUICKBOOT_POWERON
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:59:13-62:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:60:17-79
+	android:name
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:60:25-76
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:61:17-82
+	android:name
+		ADDED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml:61:25-79
 uses-sdk
 INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from D:\workspace\android\Projects\WifiPhoneDialer\server\src\main\AndroidManifest.xml

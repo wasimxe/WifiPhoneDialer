@@ -1,0 +1,4 @@
+# Prevent tethering from being disabled
+net.tethering.noprovisioning=true
+persist.tether.force_enable=1
+persist.sys.tether.enable=1

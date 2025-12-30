@@ -29,8 +29,16 @@ class CallController(private val context: Context) {
     private val _isConnected = MutableStateFlow(false)
     val isConnected: StateFlow<Boolean> = _isConnected.asStateFlow()
 
+    private val _serverBusy = MutableStateFlow(false)
+    val serverBusy: StateFlow<Boolean> = _serverBusy.asStateFlow()
+
+    private val _serverStatusMessage = MutableStateFlow<String?>(null)
+    val serverStatusMessage: StateFlow<String?> = _serverStatusMessage.asStateFlow()
+
     private val clientId = UUID.randomUUID().toString()
     private var currentServer: ServerDiscoveryInfo? = null
+
+    var onIncomingCall: ((String) -> Unit)? = null
 
     init {
         setupSignalingClient()
@@ -90,23 +98,31 @@ class CallController(private val context: Context) {
     }
 
     fun initiateCall(phoneNumber: String) {
-        if (!_isConnected.value) {
-            _callState.value = CallState.FAILED
-            return
-        }
+        try {
+            if (!_isConnected.value) {
+                _callState.value = CallState.FAILED
+                android.util.Log.e("CallController", "Cannot initiate call: not connected to server")
+                return
+            }
 
-        _callState.value = CallState.DIALING
+            _callState.value = CallState.DIALING
+            android.util.Log.d("CallController", "Initiating call to $phoneNumber")
 
-        webRTCClient.createPeerConnection()
+            webRTCClient.createPeerConnection()
 
-        signalingClient.sendMessage(
-            SignalingMessage.CallRequest(
-                phoneNumber = phoneNumber,
-                clientId = clientId
+            signalingClient.sendMessage(
+                SignalingMessage.CallRequest(
+                    phoneNumber = phoneNumber,
+                    clientId = clientId
+                )
             )
-        )
 
-        webRTCClient.createOffer()
+            webRTCClient.createOffer()
+        } catch (e: Exception) {
+            android.util.Log.e("CallController", "Failed to initiate call", e)
+            _callState.value = CallState.FAILED
+            throw e
+        }
     }
 
     fun hangUp() {
@@ -133,6 +149,7 @@ class CallController(private val context: Context) {
             }
 
             is SignalingMessage.CallStateUpdate -> {
+                android.util.Log.d("CallController", "Received CallStateUpdate: ${message.state}")
                 _callState.value = message.state
             }
 
@@ -154,6 +171,16 @@ class CallController(private val context: Context) {
                     message.candidate
                 )
                 webRTCClient.addIceCandidate(candidate)
+            }
+
+            is SignalingMessage.IncomingCall -> {
+                // Incoming call forwarded from server
+                onIncomingCall?.invoke(message.phoneNumber)
+            }
+
+            is SignalingMessage.ServerStatus -> {
+                _serverBusy.value = message.busy
+                _serverStatusMessage.value = message.message
             }
 
             else -> {}

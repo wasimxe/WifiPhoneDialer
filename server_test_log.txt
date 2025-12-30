@@ -1,0 +1,16 @@
+12-30 18:28:30.089 I/ActivityTaskManager( 1368): START u0 {flg=0x10000000 cmp=com.wifiphonedialer.server/.ServerActivity} from uid 2000
+12-30 18:28:30.090 D/EventSequenceValidator( 1368): IntentStarted during UNKNOWN. Intent { flg=0x10000000 cmp=com.wifiphonedialer.server/.ServerActivity }
+12-30 18:34:04.496 I/System.out(24969): WebRTC connection state: CONNECTING
+12-30 18:34:04.504 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:149)
+12-30 18:34:04.504 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:147)
+12-30 18:34:04.507 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:149)
+12-30 18:34:04.507 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:147)
+12-30 18:34:04.509 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:149)
+12-30 18:34:04.509 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:147)
+12-30 18:34:04.583 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:149)
+12-30 18:34:04.583 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:147)
+12-30 18:34:04.606 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:149)
+12-30 18:34:04.606 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:147)
+12-30 18:34:04.609 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:149)
+12-30 18:34:04.609 W/System.err(24969): 	at com.wifiphonedialer.server.service.ServerService$setupWebRTC$3$1.emit(ServerService.kt:147)
+12-30 18:34:46.457 I/System.out(24969): WebRTC connection state: CLOSED

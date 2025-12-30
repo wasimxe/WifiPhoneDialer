@@ -3458,9 +3458,12 @@ id progress_circular
 id progress_horizontal
 id radio
 id ratio
+id rbClientForward
+id rbSimForward
 id rectangles
 id report_drawn
 id reverseSawtooth
+id rgForwardingMode
 id right
 id rightToLeft
 id right_icon

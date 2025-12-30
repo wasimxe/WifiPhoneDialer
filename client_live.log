@@ -1,0 +1,505 @@
+--------- beginning of main
+12-30 19:01:16.470 D/MainActivity(19683): Connection state changed: false
+12-30 19:01:17.637 D/MainActivity(19683): Server found: 192.168.45.69
+12-30 19:01:17.654 D/MainActivity(19683): Connecting to 192.168.45.69:5128
+12-30 19:01:17.825 D/SignalingClient(19683): WebSocket connected successfully
+12-30 19:01:17.890 D/SignalingClient(19683): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:01:18.094 D/MainActivity(19683): Connection state changed: true
+12-30 19:01:18.110 D/MainActivity(19683): Connected to 192.168.45.69
+12-30 19:03:17.051 D/MainActivity(19683): No server found
+12-30 19:09:38.280 D/MainActivity(21249): Connection state changed: false
+12-30 19:09:38.826 D/MainActivity(21249): Server found: 192.168.45.69
+12-30 19:09:38.837 D/MainActivity(21249): Connecting to 192.168.45.69:5128
+12-30 19:09:39.117 D/SignalingClient(21249): WebSocket connected successfully
+12-30 19:09:39.118 D/SignalingClient(21249): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:09:39.333 D/MainActivity(21249): Connection state changed: true
+12-30 19:09:39.347 D/MainActivity(21249): Connected to 192.168.45.69
+12-30 19:09:59.504 E/SignalingClient(21249): WebSocket failed: null
+12-30 19:09:59.504 E/SignalingClient(21249): java.io.EOFException
+12-30 19:09:59.504 E/SignalingClient(21249): 	at okio.RealBufferedSource.require(RealBufferedSource.kt:202)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at okio.RealBufferedSource.readByte(RealBufferedSource.kt:212)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at okhttp3.internal.ws.WebSocketReader.readHeader(WebSocketReader.kt:119)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at okhttp3.internal.ws.WebSocketReader.processNextFrame(WebSocketReader.kt:102)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at okhttp3.internal.ws.RealWebSocket.loopReader(RealWebSocket.kt:293)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at okhttp3.internal.ws.RealWebSocket$connect$1.onResponse(RealWebSocket.kt:195)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 19:09:59.504 E/SignalingClient(21249): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 19:09:59.507 D/MainActivity(21249): Connection state changed: false
+12-30 19:09:59.508 D/MainActivity(21249): Disconnected from server
+12-30 19:10:07.881 D/SignalingClient(21249): WebSocket connected successfully
+12-30 19:10:07.883 D/MainActivity(21249): Connection state changed: true
+12-30 19:10:07.883 D/MainActivity(21249): Connected to 192.168.45.69
+12-30 19:10:07.886 D/SignalingClient(21249): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:10:12.208 D/CallController(21249): Initiating call to 03325429638
+12-30 19:10:12.208 D/WebRTCClient(21249): Initializing PeerConnectionFactory...
+12-30 19:10:12.554 D/WebRTCClient(21249): PeerConnectionFactory initialized successfully
+12-30 19:10:12.583 D/WebRTCClient(21249): Created audio source
+12-30 19:10:12.587 D/WebRTCClient(21249): Added audio track to peer connection
+12-30 19:10:12.587 D/WebRTCClient(21249): Audio setup completed successfully
+12-30 19:10:12.587 D/WebRTCClient(21249): PeerConnection created successfully
+12-30 19:10:12.621 D/SignalingClient(21249): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 19:15:08.234 E/SignalingClient(21249): WebSocket failed: null
+12-30 19:15:08.234 E/SignalingClient(21249): java.io.EOFException
+12-30 19:15:08.234 E/SignalingClient(21249): 	at okio.RealBufferedSource.require(RealBufferedSource.kt:202)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at okio.RealBufferedSource.readByte(RealBufferedSource.kt:212)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at okhttp3.internal.ws.WebSocketReader.readHeader(WebSocketReader.kt:119)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at okhttp3.internal.ws.WebSocketReader.processNextFrame(WebSocketReader.kt:102)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at okhttp3.internal.ws.RealWebSocket.loopReader(RealWebSocket.kt:293)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at okhttp3.internal.ws.RealWebSocket$connect$1.onResponse(RealWebSocket.kt:195)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 19:15:08.234 E/SignalingClient(21249): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 19:15:08.239 D/MainActivity(21249): Connection state changed: false
+12-30 19:15:08.240 D/MainActivity(21249): Disconnected from server
+12-30 19:16:07.859 D/MainActivity(21249): Server found: 192.168.45.69
+12-30 19:16:07.861 D/MainActivity(21249): Connecting to 192.168.45.69:5128
+12-30 19:16:07.868 D/MainActivity(21249): Connection state changed: false
+12-30 19:16:07.868 D/MainActivity(21249): Disconnected from server
+12-30 19:16:08.127 D/SignalingClient(21249): WebSocket connected successfully
+12-30 19:16:08.136 D/MainActivity(21249): Connection state changed: true
+12-30 19:16:08.137 D/MainActivity(21249): Connected to 192.168.45.69
+12-30 19:16:08.249 D/SignalingClient(21249): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:17:30.268 D/CallController(21249): Initiating call to 03325429638
+12-30 19:17:30.269 D/WebRTCClient(21249): Initializing PeerConnectionFactory...
+12-30 19:17:30.298 D/WebRTCClient(21249): PeerConnectionFactory initialized successfully
+12-30 19:17:30.308 D/WebRTCClient(21249): Created audio source
+12-30 19:17:30.309 D/WebRTCClient(21249): Added audio track to peer connection
+12-30 19:17:30.309 D/WebRTCClient(21249): Audio setup completed successfully
+12-30 19:17:30.309 D/WebRTCClient(21249): PeerConnection created successfully
+12-30 19:17:30.339 D/SignalingClient(21249): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 19:17:31.184 D/SignalingClient(21249): Message: {"sdp":"v\u003d0\r\no\u003d- 1585682744931781794 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:Us4Q\r\na\u003dice-pwd:Ik7JWEpQw817L2YWQHhsnhgE\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 18:57:D5:D7:BA:EB:69:82:EF:39:C5:6E:3D:57:5A:56:FF:0C:41:27:F8:95:4D:73:D4:12:F0:4A:0A:2B:29:20\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:1288059492 cname:7I0S7S4b3pHGfxWb\r\n","type":"ANSWER"}
+12-30 19:22:28.661 E/SignalingClient(21249): WebSocket failed: null
+12-30 19:22:28.661 E/SignalingClient(21249): java.io.EOFException
+12-30 19:22:28.661 E/SignalingClient(21249): 	at okio.RealBufferedSource.require(RealBufferedSource.kt:202)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at okio.RealBufferedSource.readByte(RealBufferedSource.kt:212)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at okhttp3.internal.ws.WebSocketReader.readHeader(WebSocketReader.kt:119)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at okhttp3.internal.ws.WebSocketReader.processNextFrame(WebSocketReader.kt:102)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at okhttp3.internal.ws.RealWebSocket.loopReader(RealWebSocket.kt:293)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at okhttp3.internal.ws.RealWebSocket$connect$1.onResponse(RealWebSocket.kt:195)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 19:22:28.661 E/SignalingClient(21249): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 19:22:28.669 D/MainActivity(21249): Connection state changed: false
+12-30 19:22:28.669 D/MainActivity(21249): Disconnected from server
+12-30 19:26:08.180 D/SignalingClient(21249): WebSocket connected successfully
+12-30 19:26:08.181 D/MainActivity(21249): Connection state changed: true
+12-30 19:26:08.181 D/MainActivity(21249): Connected to 192.168.45.69
+12-30 19:26:08.243 D/SignalingClient(21249): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:26:11.033 D/CallController(21249): Initiating call to 03325429638
+12-30 19:26:11.033 D/WebRTCClient(21249): PeerConnectionFactory already initialized, skipping
+12-30 19:26:15.180 D/MainActivity(22843): Connection state changed: false
+12-30 19:26:15.324 D/MainActivity(22843): Server found: 192.168.45.69
+12-30 19:26:15.325 D/MainActivity(22843): Connecting to 192.168.45.69:5128
+12-30 19:26:15.633 D/SignalingClient(22843): WebSocket connected successfully
+12-30 19:26:15.634 D/SignalingClient(22843): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:26:16.031 D/MainActivity(22843): Connection state changed: true
+12-30 19:26:16.040 D/MainActivity(22843): Connected to 192.168.45.69
+12-30 19:26:47.314 D/CallController(22843): Initiating call to 03325429638
+12-30 19:26:47.314 D/WebRTCClient(22843): Initializing PeerConnectionFactory...
+12-30 19:26:47.592 D/WebRTCClient(22843): PeerConnectionFactory initialized successfully
+12-30 19:26:47.615 D/WebRTCClient(22843): Created audio source
+12-30 19:26:47.619 D/WebRTCClient(22843): Added audio track to peer connection
+12-30 19:26:47.619 D/WebRTCClient(22843): Audio setup completed successfully
+12-30 19:26:47.619 D/WebRTCClient(22843): PeerConnection created successfully
+12-30 19:26:47.681 D/SignalingClient(22843): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 19:26:48.179 D/SignalingClient(22843): Message: {"sdp":"v\u003d0\r\no\u003d- 2970323426702846808 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:BM5O\r\na\u003dice-pwd:p76XD0rn+4GmNlx1dHloRWYw\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 34:67:A7:24:2F:91:82:7C:EB:66:6A:F3:4C:9E:97:18:0E:1F:92:80:1A:C9:EB:8A:D4:1C:36:8C:B2:B7:4F:28\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:4212251823 cname:mxtce9nKA2lnMQkd\r\n","type":"ANSWER"}
+12-30 19:35:03.050 D/MainActivity(24018): Connection state changed: false
+12-30 19:35:04.346 D/MainActivity(24018): Server found: 192.168.45.69
+12-30 19:35:04.371 D/MainActivity(24018): Connecting to 192.168.45.69:5128
+12-30 19:35:04.548 D/SignalingClient(24018): WebSocket connected successfully
+12-30 19:35:04.550 D/SignalingClient(24018): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:35:04.911 D/MainActivity(24018): Connection state changed: true
+12-30 19:35:04.924 D/MainActivity(24018): Connected to 192.168.45.69
+12-30 19:37:00.514 D/MainActivity(24018): Connection state changed: false
+12-30 19:37:00.571 D/MainActivity(24018): Server found: 192.168.45.69
+12-30 19:37:00.573 D/MainActivity(24018): Connecting to 192.168.45.69:5128
+12-30 19:37:00.764 D/SignalingClient(24018): WebSocket connected successfully
+12-30 19:37:00.850 D/SignalingClient(24018): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:37:00.987 D/MainActivity(24018): Connection state changed: true
+12-30 19:37:00.991 D/MainActivity(24018): Connected to 192.168.45.69
+12-30 19:37:17.993 D/MainActivity(24018): Server found: 192.168.45.69
+12-30 19:37:17.995 D/MainActivity(24018): Connecting to 192.168.45.69:5128
+12-30 19:37:18.004 D/MainActivity(24018): Connection state changed: false
+12-30 19:37:18.004 D/MainActivity(24018): Disconnected from server
+12-30 19:37:18.181 D/SignalingClient(24018): WebSocket connected successfully
+12-30 19:37:18.229 D/SignalingClient(24018): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:37:18.339 D/MainActivity(24018): Connection state changed: true
+12-30 19:37:18.340 D/MainActivity(24018): Connected to 192.168.45.69
+12-30 19:42:11.891 D/MainActivity(27293): Connection state changed: false
+12-30 19:42:12.668 D/MainActivity(27293): Server found: 192.168.45.69
+12-30 19:42:12.677 D/MainActivity(27293): Connecting to 192.168.45.69:5128
+12-30 19:42:12.794 D/SignalingClient(27293): WebSocket connected successfully
+12-30 19:42:12.799 D/SignalingClient(27293): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:42:12.856 D/MainActivity(27293): Connection state changed: true
+12-30 19:42:12.868 D/MainActivity(27293): Connected to 192.168.45.69
+12-30 19:42:17.461 D/CallController(27293): Initiating call to 03325429638
+12-30 19:42:17.461 D/WebRTCClient(27293): Initializing PeerConnectionFactory...
+12-30 19:42:17.791 D/WebRTCClient(27293): PeerConnectionFactory initialized successfully
+12-30 19:42:17.814 D/WebRTCClient(27293): Created audio source
+12-30 19:42:17.818 D/WebRTCClient(27293): Added audio track to peer connection
+12-30 19:42:17.818 D/WebRTCClient(27293): Audio setup completed successfully
+12-30 19:42:17.818 D/WebRTCClient(27293): PeerConnection created successfully
+12-30 19:42:17.836 D/SignalingClient(27293): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 19:42:18.464 D/SignalingClient(27293): Message: {"sdp":"v\u003d0\r\no\u003d- 4999678314807799489 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:mWpe\r\na\u003dice-pwd:J6XeWAL+e5GL8iuCFxfZgNj7\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 0E:F8:9A:FB:AC:CB:3A:CC:66:B1:D6:FB:AD:A1:8E:38:E3:1E:28:C7:D5:F6:B8:68:19:56:8D:BF:1E:F6:80:A9\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:642919585 cname:SNVe/jQbfV34DJTZ\r\n","type":"ANSWER"}
+12-30 19:47:01.336 E/SignalingClient(27293): WebSocket failed: null
+12-30 19:47:01.336 E/SignalingClient(27293): java.io.EOFException
+12-30 19:47:01.336 E/SignalingClient(27293): 	at okio.RealBufferedSource.require(RealBufferedSource.kt:202)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at okio.RealBufferedSource.readByte(RealBufferedSource.kt:212)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at okhttp3.internal.ws.WebSocketReader.readHeader(WebSocketReader.kt:119)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at okhttp3.internal.ws.WebSocketReader.processNextFrame(WebSocketReader.kt:102)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at okhttp3.internal.ws.RealWebSocket.loopReader(RealWebSocket.kt:293)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at okhttp3.internal.ws.RealWebSocket$connect$1.onResponse(RealWebSocket.kt:195)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 19:47:01.336 E/SignalingClient(27293): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 19:47:01.339 D/MainActivity(27293): Connection state changed: false
+12-30 19:47:01.339 D/MainActivity(27293): Disconnected from server
+12-30 19:49:11.644 D/MainActivity(28386): Connection state changed: false
+12-30 19:49:12.124 D/MainActivity(28386): Server found: 192.168.45.69
+12-30 19:49:12.130 D/MainActivity(28386): Connecting to 192.168.45.69:5128
+12-30 19:49:12.474 E/SignalingClient(28386): WebSocket failed: Failed to connect to /192.168.45.69:5128
+12-30 19:49:12.474 E/SignalingClient(28386): java.net.ConnectException: Failed to connect to /192.168.45.69:5128
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:297)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:207)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 19:49:12.474 E/SignalingClient(28386): Caused by: java.net.ConnectException: failed to connect to /192.168.45.69 (port 5128) from /192.168.45.36 (port 48764) after 15000ms: isConnected failed: ECONNREFUSED (Connection refused)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at libcore.io.IoBridge.isConnected(IoBridge.java:347)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at libcore.io.IoBridge.connectErrno(IoBridge.java:237)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at libcore.io.IoBridge.connect(IoBridge.java:179)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at java.net.Socket.connect(Socket.java:646)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:128)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:295)
+12-30 19:49:12.474 E/SignalingClient(28386): 	... 18 more
+12-30 19:49:12.474 E/SignalingClient(28386): Caused by: android.system.ErrnoException: isConnected failed: ECONNREFUSED (Connection refused)
+12-30 19:49:12.474 E/SignalingClient(28386): 	at libcore.io.IoBridge.isConnected(IoBridge.java:334)
+12-30 19:49:12.474 E/SignalingClient(28386): 	... 28 more
+12-30 19:52:09.480 D/MainActivity(28643): Server found: 192.168.45.69
+12-30 19:52:09.481 D/MainActivity(28643): Connecting to 192.168.45.69:5128
+12-30 19:52:09.517 D/MainActivity(28643): Connection state changed: false
+12-30 19:52:09.517 D/MainActivity(28643): Disconnected from server
+12-30 19:52:09.842 D/SignalingClient(28643): WebSocket connected successfully
+12-30 19:52:09.843 D/SignalingClient(28643): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 19:52:10.045 D/MainActivity(28643): Connection state changed: true
+12-30 19:52:10.103 D/MainActivity(28643): Connected to 192.168.45.69
+12-30 19:52:22.510 D/CallController(28643): Initiating call to 0332 5429638
+12-30 19:52:22.510 D/WebRTCClient(28643): Initializing PeerConnectionFactory...
+12-30 19:52:22.817 D/WebRTCClient(28643): PeerConnectionFactory initialized successfully
+12-30 19:52:22.838 D/WebRTCClient(28643): Created audio source
+12-30 19:52:22.842 D/WebRTCClient(28643): Added audio track to peer connection
+12-30 19:52:22.842 D/WebRTCClient(28643): Audio setup completed successfully
+12-30 19:52:22.842 D/WebRTCClient(28643): PeerConnection created successfully
+12-30 19:52:22.905 D/SignalingClient(28643): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 19:52:23.357 D/SignalingClient(28643): Message: {"sdp":"v\u003d0\r\no\u003d- 1379830108473691461 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:Y1oO\r\na\u003dice-pwd:DOvrtwB08nwM60m5KHt9xnTe\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 C1:BD:9A:BC:CB:8A:20:A7:F7:ED:46:F2:DC:D7:68:21:25:C3:26:15:9D:F8:1F:B3:15:44:5B:36:BC:EC:A2:BF\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:248742578 cname:AE71InWXTaP8sQVd\r\n","type":"ANSWER"}
+12-30 20:02:37.683 D/MainActivity(29323): Server found: 192.168.45.69
+12-30 20:02:37.684 D/MainActivity(29323): Connecting to 192.168.45.69:5128
+12-30 20:02:37.720 D/MainActivity(29323): Connection state changed: false
+12-30 20:02:37.721 D/MainActivity(29323): Disconnected from server
+12-30 20:02:37.940 D/SignalingClient(29323): WebSocket connected successfully
+12-30 20:02:37.941 D/SignalingClient(29323): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:02:38.156 D/MainActivity(29323): Connection state changed: true
+12-30 20:02:38.191 D/MainActivity(29323): Connected to 192.168.45.69
+12-30 20:03:59.168 D/CallController(29323): Initiating call to 0332 5429638
+12-30 20:03:59.168 D/WebRTCClient(29323): Initializing PeerConnectionFactory...
+12-30 20:03:59.467 D/WebRTCClient(29323): PeerConnectionFactory initialized successfully
+12-30 20:03:59.489 D/WebRTCClient(29323): Created audio source
+12-30 20:03:59.493 D/WebRTCClient(29323): Added audio track to peer connection
+12-30 20:03:59.493 D/WebRTCClient(29323): Audio setup completed successfully
+12-30 20:03:59.493 D/WebRTCClient(29323): PeerConnection created successfully
+12-30 20:03:59.519 D/SignalingClient(29323): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:04:00.077 D/SignalingClient(29323): Message: {"sdp":"v\u003d0\r\no\u003d- 4683362485710550696 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:zGXi\r\na\u003dice-pwd:3JsST2g9HDq0Il9osK4Ky5vd\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 8C:36:7D:F6:B0:9A:A4:74:5F:1E:1B:DC:52:3F:C4:82:A0:9E:43:B6:04:8E:D7:0D:8A:8E:90:B2:8C:A1:8D:65\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:534523679 cname:2vgRJde/BW/6fKZv\r\n","type":"ANSWER"}
+12-30 20:04:16.044 D/MainActivity(29323): No server found
+12-30 20:04:16.743 E/SignalingClient(29323): WebSocket failed: Software caused connection abort
+12-30 20:04:16.743 E/SignalingClient(29323): java.net.SocketException: Software caused connection abort
+12-30 20:04:16.743 E/SignalingClient(29323): 	at java.net.SocketInputStream.socketRead0(Native Method)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at java.net.SocketInputStream.read(SocketInputStream.java:173)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okio.InputStreamSource.read(JvmOkio.kt:93)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okio.AsyncTimeout$source$1.read(AsyncTimeout.kt:128)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okio.RealBufferedSource.request(RealBufferedSource.kt:209)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okio.RealBufferedSource.require(RealBufferedSource.kt:202)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okio.RealBufferedSource.readByte(RealBufferedSource.kt:212)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okhttp3.internal.ws.WebSocketReader.readHeader(WebSocketReader.kt:119)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okhttp3.internal.ws.WebSocketReader.processNextFrame(WebSocketReader.kt:102)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okhttp3.internal.ws.RealWebSocket.loopReader(RealWebSocket.kt:293)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okhttp3.internal.ws.RealWebSocket$connect$1.onResponse(RealWebSocket.kt:195)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 20:04:16.743 E/SignalingClient(29323): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 20:04:16.746 D/MainActivity(29323): Connection state changed: false
+12-30 20:04:16.746 D/MainActivity(29323): Disconnected from server
+12-30 20:06:43.995 E/SignalingClient(29323): WebSocket failed: Failed to connect to /192.168.45.69:5128
+12-30 20:06:43.995 E/SignalingClient(29323): java.net.ConnectException: Failed to connect to /192.168.45.69:5128
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:297)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.RealConnection.connect(RealConnection.kt:207)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.ExchangeFinder.findConnection(ExchangeFinder.kt:226)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.ExchangeFinder.findHealthyConnection(ExchangeFinder.kt:106)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.ExchangeFinder.find(ExchangeFinder.kt:74)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.RealCall.initExchange$okhttp(RealCall.kt:255)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.ConnectInterceptor.intercept(ConnectInterceptor.kt:32)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.cache.CacheInterceptor.intercept(CacheInterceptor.kt:95)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.http.BridgeInterceptor.intercept(BridgeInterceptor.kt:83)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.http.RetryAndFollowUpInterceptor.intercept(RetryAndFollowUpInterceptor.kt:76)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.http.RealInterceptorChain.proceed(RealInterceptorChain.kt:109)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.RealCall.getResponseWithInterceptorChain$okhttp(RealCall.kt:201)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:517)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 20:06:43.995 E/SignalingClient(29323): Caused by: java.net.ConnectException: failed to connect to /192.168.45.69 (port 5128) from /:: (port 0) after 15000ms: connect failed: ENETUNREACH (Network is unreachable)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at libcore.io.IoBridge.connect(IoBridge.java:187)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.net.PlainSocketImpl.socketConnect(PlainSocketImpl.java:142)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:390)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:230)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:212)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:436)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at java.net.Socket.connect(Socket.java:646)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.platform.Platform.connectSocket(Platform.kt:128)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at okhttp3.internal.connection.RealConnection.connectSocket(RealConnection.kt:295)
+12-30 20:06:43.995 E/SignalingClient(29323): 	... 18 more
+12-30 20:06:43.995 E/SignalingClient(29323): Caused by: android.system.ErrnoException: connect failed: ENETUNREACH (Network is unreachable)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at libcore.io.Linux.connect(Native Method)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at libcore.io.ForwardingOs.connect(ForwardingOs.java:201)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at libcore.io.BlockGuardOs.connect(BlockGuardOs.java:158)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at libcore.io.ForwardingOs.connect(ForwardingOs.java:201)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at libcore.io.IoBridge.connectErrno(IoBridge.java:218)
+12-30 20:06:43.995 E/SignalingClient(29323): 	at libcore.io.IoBridge.connect(IoBridge.java:179)
+12-30 20:06:43.995 E/SignalingClient(29323): 	... 26 more
+12-30 20:07:32.697 D/MainActivity(29323): No server found
+12-30 20:10:39.824 D/MainActivity(29323): Server found: 192.168.6.17
+12-30 20:10:39.826 D/MainActivity(29323): Connecting to 192.168.6.17:5128
+12-30 20:10:39.837 D/MainActivity(29323): Connection state changed: false
+12-30 20:10:39.837 D/MainActivity(29323): Disconnected from server
+12-30 20:10:40.008 D/SignalingClient(29323): WebSocket connected successfully
+12-30 20:10:40.103 D/SignalingClient(29323): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:10:40.168 D/MainActivity(29323): Connection state changed: true
+12-30 20:10:40.169 D/MainActivity(29323): Connected to 192.168.6.17
+12-30 20:11:41.662 D/CallController(29323): Initiating call to 0332 5429638
+12-30 20:11:41.662 D/WebRTCClient(29323): Initializing PeerConnectionFactory...
+12-30 20:11:41.691 D/WebRTCClient(29323): PeerConnectionFactory initialized successfully
+12-30 20:11:41.703 D/WebRTCClient(29323): Created audio source
+12-30 20:11:41.705 D/WebRTCClient(29323): Added audio track to peer connection
+12-30 20:11:41.705 D/WebRTCClient(29323): Audio setup completed successfully
+12-30 20:11:41.705 D/WebRTCClient(29323): PeerConnection created successfully
+12-30 20:11:41.764 D/SignalingClient(29323): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:11:42.491 D/SignalingClient(29323): Message: {"sdp":"v\u003d0\r\no\u003d- 9221529624623025995 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:yPFU\r\na\u003dice-pwd:MdlfkJd87hgeo0XQggohCxH1\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 90:9A:96:1A:B0:D1:E2:88:73:49:BA:9A:4A:42:D1:D7:96:3D:3D:6C:1B:CD:1A:A2:61:6A:55:6B:20:0F:8E:00\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:2555227376 cname:SyghBWtQh6JGj+Oe\r\n","type":"ANSWER"}
+12-30 20:12:01.712 D/CallController(29323): Initiating call to 0332 5429638
+12-30 20:12:01.712 D/WebRTCClient(29323): PeerConnectionFactory already initialized, skipping
+12-30 20:12:05.713 D/MainActivity(30512): Connection state changed: false
+12-30 20:12:06.323 D/MainActivity(30512): Server found: 192.168.6.17
+12-30 20:12:06.328 D/MainActivity(30512): Connecting to 192.168.6.17:5128
+12-30 20:12:06.705 D/SignalingClient(30512): WebSocket connected successfully
+12-30 20:12:06.707 D/SignalingClient(30512): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:12:06.720 D/MainActivity(30512): Connection state changed: true
+12-30 20:12:06.736 D/MainActivity(30512): Connected to 192.168.6.17
+12-30 20:12:08.900 D/CallController(30512): Initiating call to 0332 5429638
+12-30 20:12:08.901 D/WebRTCClient(30512): Initializing PeerConnectionFactory...
+12-30 20:12:09.315 D/WebRTCClient(30512): PeerConnectionFactory initialized successfully
+12-30 20:12:09.350 D/WebRTCClient(30512): Created audio source
+12-30 20:12:09.355 D/WebRTCClient(30512): Added audio track to peer connection
+12-30 20:12:09.355 D/WebRTCClient(30512): Audio setup completed successfully
+12-30 20:12:09.355 D/WebRTCClient(30512): PeerConnection created successfully
+12-30 20:12:09.409 D/SignalingClient(30512): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:12:09.849 D/SignalingClient(30512): Message: {"sdp":"v\u003d0\r\no\u003d- 8287607537924577480 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:sKZn\r\na\u003dice-pwd:w7v1QXnz+sx47Il1VTsPhPpN\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 03:24:E7:C6:39:37:14:34:66:0B:36:68:D4:5D:06:EC:BA:0F:8F:DE:B4:4F:D6:28:50:94:F0:0D:4C:07:02:69\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:1932266527 cname:3N5Jgt34ZQmQ2Ds5\r\n","type":"ANSWER"}
+12-30 20:13:15.269 E/SignalingClient(30512): WebSocket failed: null
+12-30 20:13:15.269 E/SignalingClient(30512): java.io.EOFException
+12-30 20:13:15.269 E/SignalingClient(30512): 	at okio.RealBufferedSource.require(RealBufferedSource.kt:202)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at okio.RealBufferedSource.readByte(RealBufferedSource.kt:212)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at okhttp3.internal.ws.WebSocketReader.readHeader(WebSocketReader.kt:119)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at okhttp3.internal.ws.WebSocketReader.processNextFrame(WebSocketReader.kt:102)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at okhttp3.internal.ws.RealWebSocket.loopReader(RealWebSocket.kt:293)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at okhttp3.internal.ws.RealWebSocket$connect$1.onResponse(RealWebSocket.kt:195)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 20:13:15.269 E/SignalingClient(30512): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 20:13:15.276 D/MainActivity(30512): Connection state changed: false
+12-30 20:13:15.276 D/MainActivity(30512): Disconnected from server
+12-30 20:13:19.210 D/MainActivity(30743): Server found: 192.168.6.17
+12-30 20:13:19.210 D/MainActivity(30743): Connecting to 192.168.6.17:5128
+12-30 20:13:19.247 D/MainActivity(30743): Connection state changed: false
+12-30 20:13:19.247 D/MainActivity(30743): Disconnected from server
+12-30 20:13:19.403 D/SignalingClient(30743): WebSocket connected successfully
+12-30 20:13:19.412 D/SignalingClient(30743): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:13:19.760 D/MainActivity(30743): Connection state changed: true
+12-30 20:13:19.781 D/MainActivity(30743): Connected to 192.168.6.17
+12-30 20:13:24.617 D/CallController(30743): Initiating call to 0332 5429638
+12-30 20:13:24.618 D/WebRTCClient(30743): Initializing PeerConnectionFactory...
+12-30 20:13:24.925 D/WebRTCClient(30743): PeerConnectionFactory initialized successfully
+12-30 20:13:24.945 D/WebRTCClient(30743): Created audio source
+12-30 20:13:24.948 D/WebRTCClient(30743): Added audio track to peer connection
+12-30 20:13:24.948 D/WebRTCClient(30743): Audio setup completed successfully
+12-30 20:13:24.949 D/WebRTCClient(30743): PeerConnection created successfully
+12-30 20:13:24.972 D/SignalingClient(30743): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:13:26.164 D/SignalingClient(30743): Message: {"sdp":"v\u003d0\r\no\u003d- 7380969213852639319 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:87uh\r\na\u003dice-pwd:VeQrFY0AnV7z/Ffzts0xkoja\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 66:AB:73:A3:2F:3B:03:2C:A0:0F:CB:19:F6:6D:1C:84:C9:07:52:BF:BF:F6:F3:99:AB:C3:E7:04:04:B6:4A:3E\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:4162088817 cname:gzwBjpfbGhyZTbvy\r\n","type":"ANSWER"}
+12-30 20:22:34.109 D/MainActivity(31919): Connection state changed: false
+12-30 20:24:08.029 D/MainActivity(31919): Server found: 192.168.92.199
+12-30 20:24:08.036 D/MainActivity(31919): Connecting to 192.168.92.199:5128
+12-30 20:24:08.276 D/SignalingClient(31919): WebSocket connected successfully
+12-30 20:24:08.278 D/MainActivity(31919): Connection state changed: true
+12-30 20:24:08.288 D/MainActivity(31919): Connected to 192.168.92.199
+12-30 20:24:08.355 D/SignalingClient(31919): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:24:21.023 D/CallActivity(31919): Call state updated to: IDLE
+12-30 20:24:21.026 D/CallActivity(31919): Call state updated to: DIALING
+12-30 20:24:21.027 D/CallController(31919): Initiating call to 0332 5429638
+12-30 20:24:21.027 D/WebRTCClient(31919): Initializing PeerConnectionFactory...
+12-30 20:24:21.305 D/WebRTCClient(31919): PeerConnectionFactory initialized successfully
+12-30 20:24:21.325 D/WebRTCClient(31919): Created audio source
+12-30 20:24:21.328 D/WebRTCClient(31919): Added audio track to peer connection
+12-30 20:24:21.329 D/WebRTCClient(31919): Audio setup completed successfully
+12-30 20:24:21.329 D/WebRTCClient(31919): PeerConnection created successfully
+12-30 20:24:21.396 D/SignalingClient(31919): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:24:22.650 D/SignalingClient(31919): Message: {"sdp":"v\u003d0\r\no\u003d- 7442339347139316600 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:Gmdm\r\na\u003dice-pwd:YFymC6ZkCiNhgjyhvndyOp9n\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 81:A7:B4:26:C9:C9:28:FA:D6:49:B9:5F:09:BE:15:58:1F:E7:7C:B5:96:92:9C:C7:63:F0:74:4A:8D:51:09:3C\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:3337154693 cname:GGFHzY21PE02HDSN\r\n","type":"ANSWER"}
+12-30 20:24:26.138 D/CallActivity(31919): Call state updated to: DISCONNECTED
+12-30 20:24:26.138 D/CallActivity(31919): Call DISCONNECTED, finishing activity
+12-30 20:24:59.737 D/CallActivity(31919): Call state updated to: DISCONNECTED
+12-30 20:24:59.737 D/CallActivity(31919): Call DISCONNECTED, finishing activity
+12-30 20:24:59.745 D/CallActivity(31919): Call state updated to: DIALING
+12-30 20:24:59.745 D/CallController(31919): Initiating call to 0332 5429638
+12-30 20:24:59.745 D/WebRTCClient(31919): PeerConnectionFactory already initialized, skipping
+12-30 20:25:07.125 D/MainActivity(32435): Connection state changed: false
+12-30 20:25:07.672 D/MainActivity(32435): Server found: 192.168.92.199
+12-30 20:25:07.675 D/MainActivity(32435): Connecting to 192.168.92.199:5128
+12-30 20:25:08.047 D/SignalingClient(32435): WebSocket connected successfully
+12-30 20:25:08.053 D/SignalingClient(32435): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:25:08.137 D/MainActivity(32435): Connection state changed: true
+12-30 20:25:08.145 D/MainActivity(32435): Connected to 192.168.92.199
+12-30 20:25:09.901 D/CallActivity(32435): Call state updated to: IDLE
+12-30 20:25:09.905 D/CallActivity(32435): Call state updated to: DIALING
+12-30 20:25:09.906 D/CallController(32435): Initiating call to 0332 5429638
+12-30 20:25:09.906 D/WebRTCClient(32435): Initializing PeerConnectionFactory...
+12-30 20:25:10.321 D/WebRTCClient(32435): PeerConnectionFactory initialized successfully
+12-30 20:25:10.357 D/WebRTCClient(32435): Created audio source
+12-30 20:25:10.361 D/WebRTCClient(32435): Added audio track to peer connection
+12-30 20:25:10.361 D/WebRTCClient(32435): Audio setup completed successfully
+12-30 20:25:10.361 D/WebRTCClient(32435): PeerConnection created successfully
+12-30 20:25:10.421 D/SignalingClient(32435): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:25:10.868 D/SignalingClient(32435): Message: {"sdp":"v\u003d0\r\no\u003d- 3040147082027313932 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:VXyu\r\na\u003dice-pwd:+Kl8DByd+LVKTmNFMuGz5Xud\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 36:5A:84:A2:32:44:8D:B9:68:A2:D1:81:2A:06:52:E7:74:B1:CD:BD:FF:E3:36:49:6F:14:DF:D0:B2:F0:E0:2D\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:2333490847 cname:ILyJzB+gtT3VHQef\r\n","type":"ANSWER"}
+12-30 20:25:24.177 D/CallActivity(32435): Call state updated to: DISCONNECTED
+12-30 20:25:24.177 D/CallActivity(32435): Call DISCONNECTED, finishing activity
+12-30 20:25:37.089 D/CallActivity(32435): Call state updated to: DISCONNECTED
+12-30 20:25:37.089 D/CallActivity(32435): Call DISCONNECTED, finishing activity
+12-30 20:25:37.099 D/CallActivity(32435): Call state updated to: DIALING
+12-30 20:25:37.099 D/CallController(32435): Initiating call to 0332 5429638
+12-30 20:25:37.100 D/WebRTCClient(32435): PeerConnectionFactory already initialized, skipping
+12-30 20:25:45.811 D/MainActivity(32684): Server found: 192.168.92.199
+12-30 20:25:45.812 D/MainActivity(32684): Connecting to 192.168.92.199:5128
+12-30 20:25:45.848 D/MainActivity(32684): Connection state changed: false
+12-30 20:25:45.848 D/MainActivity(32684): Disconnected from server
+12-30 20:25:45.975 D/SignalingClient(32684): WebSocket connected successfully
+12-30 20:25:45.976 D/SignalingClient(32684): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:25:46.340 D/MainActivity(32684): Connection state changed: true
+12-30 20:25:46.352 D/MainActivity(32684): Connected to 192.168.92.199
+12-30 20:25:48.364 D/CallActivity(32684): Call state updated to: IDLE
+12-30 20:25:48.369 D/CallActivity(32684): Call state updated to: DIALING
+12-30 20:25:48.370 D/CallController(32684): Initiating call to 0332 5429638
+12-30 20:25:48.370 D/WebRTCClient(32684): Initializing PeerConnectionFactory...
+12-30 20:25:48.804 D/WebRTCClient(32684): PeerConnectionFactory initialized successfully
+12-30 20:25:48.830 D/WebRTCClient(32684): Created audio source
+12-30 20:25:48.834 D/WebRTCClient(32684): Added audio track to peer connection
+12-30 20:25:48.834 D/WebRTCClient(32684): Audio setup completed successfully
+12-30 20:25:48.834 D/WebRTCClient(32684): PeerConnection created successfully
+12-30 20:25:48.866 D/SignalingClient(32684): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:25:49.367 D/SignalingClient(32684): Message: {"sdp":"v\u003d0\r\no\u003d- 2730868212474573295 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:0myD\r\na\u003dice-pwd:bLoavu6C0DwYZGwEQfFFRZ8i\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 0F:51:F3:44:92:B6:25:F5:0C:2C:A6:EB:1D:51:7C:1A:52:4A:17:5F:03:74:99:2A:28:C0:4B:08:9A:76:05:77\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:3155564558 cname:dBGgdrgl/4B11f2k\r\n","type":"ANSWER"}
+12-30 20:26:09.462 D/CallActivity(32684): Call state updated to: DISCONNECTED
+12-30 20:26:09.462 D/CallActivity(32684): Call DISCONNECTED, finishing activity
+12-30 20:43:36.735 D/CallActivity(32684): Call state updated to: DISCONNECTED
+12-30 20:43:36.735 D/CallActivity(32684): Call DISCONNECTED, finishing activity
+12-30 20:43:36.744 D/CallActivity(32684): Call state updated to: DIALING
+12-30 20:43:36.744 D/CallController(32684): Initiating call to 0332 5429638
+12-30 20:43:36.745 D/WebRTCClient(32684): PeerConnectionFactory already initialized, skipping
+12-30 20:43:45.337 D/MainActivity( 2344): Server found: 192.168.92.199
+12-30 20:43:45.338 D/MainActivity( 2344): Connecting to 192.168.92.199:5128
+12-30 20:43:45.370 D/MainActivity( 2344): Connection state changed: false
+12-30 20:43:45.370 D/MainActivity( 2344): Disconnected from server
+12-30 20:43:45.750 D/SignalingClient( 2344): WebSocket connected successfully
+12-30 20:43:45.751 D/SignalingClient( 2344): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:43:45.843 D/MainActivity( 2344): Connection state changed: true
+12-30 20:43:45.851 D/MainActivity( 2344): Connected to 192.168.92.199
+12-30 20:43:48.947 D/CallActivity( 2344): Call state updated to: IDLE
+12-30 20:43:48.950 D/CallActivity( 2344): Call state updated to: DIALING
+12-30 20:43:48.951 D/CallController( 2344): Initiating call to 0332 5429638
+12-30 20:43:48.951 D/WebRTCClient( 2344): Initializing PeerConnectionFactory...
+12-30 20:43:49.363 D/WebRTCClient( 2344): PeerConnectionFactory initialized successfully
+12-30 20:43:49.397 D/WebRTCClient( 2344): Created audio source
+12-30 20:43:49.401 D/WebRTCClient( 2344): Added audio track to peer connection
+12-30 20:43:49.401 D/WebRTCClient( 2344): Audio setup completed successfully
+12-30 20:43:49.401 D/WebRTCClient( 2344): PeerConnection created successfully
+12-30 20:43:49.426 D/SignalingClient( 2344): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:43:49.989 D/SignalingClient( 2344): Message: {"sdp":"v\u003d0\r\no\u003d- 4111099985115708597 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:dCSG\r\na\u003dice-pwd:xFQKfM//N7l9CbhQbvOyRP2V\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 AB:7A:43:BD:14:1A:23:00:45:13:89:AF:C8:31:AF:A4:93:8F:13:22:D1:08:5E:78:7D:E6:0B:3D:BE:7F:6E:23\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:963204779 cname:/0TmivEO1DbQ8AY6\r\n","type":"ANSWER"}
+12-30 20:43:52.176 D/MainActivity( 2344): No server found
+12-30 20:44:12.169 D/CallActivity( 2344): Call state updated to: DISCONNECTED
+12-30 20:44:12.169 D/CallActivity( 2344): Call DISCONNECTED, finishing activity
+12-30 20:47:44.822 E/SignalingClient( 2344): WebSocket failed: null
+12-30 20:47:44.822 E/SignalingClient( 2344): java.io.EOFException
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at okio.RealBufferedSource.require(RealBufferedSource.kt:202)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at okio.RealBufferedSource.readByte(RealBufferedSource.kt:212)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at okhttp3.internal.ws.WebSocketReader.readHeader(WebSocketReader.kt:119)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at okhttp3.internal.ws.WebSocketReader.processNextFrame(WebSocketReader.kt:102)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at okhttp3.internal.ws.RealWebSocket.loopReader(RealWebSocket.kt:293)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at okhttp3.internal.ws.RealWebSocket$connect$1.onResponse(RealWebSocket.kt:195)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at okhttp3.internal.connection.RealCall$AsyncCall.run(RealCall.kt:519)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+12-30 20:47:44.822 E/SignalingClient( 2344): 	at java.lang.Thread.run(Thread.java:1119)
+12-30 20:47:44.825 D/MainActivity( 2344): Connection state changed: false
+12-30 20:47:44.825 D/MainActivity( 2344): Disconnected from server
+12-30 20:50:27.428 D/SignalingClient( 2344): WebSocket connected successfully
+12-30 20:50:27.428 D/MainActivity( 2344): Connection state changed: true
+12-30 20:50:27.429 D/MainActivity( 2344): Connected to 192.168.92.199
+12-30 20:50:27.500 D/SignalingClient( 2344): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:50:32.382 D/CallActivity( 2344): Call state updated to: DISCONNECTED
+12-30 20:50:32.382 D/CallActivity( 2344): Call DISCONNECTED, finishing activity
+12-30 20:50:32.390 D/CallActivity( 2344): Call state updated to: DIALING
+12-30 20:50:32.391 D/CallController( 2344): Initiating call to 0332 5429638
+12-30 20:50:32.391 D/WebRTCClient( 2344): PeerConnectionFactory already initialized, skipping
+12-30 20:50:44.029 D/MainActivity( 2940): Connection state changed: false
+12-30 20:50:44.498 D/MainActivity( 2940): Server found: 192.168.92.199
+12-30 20:50:44.502 D/MainActivity( 2940): Connecting to 192.168.92.199:5128
+12-30 20:50:44.773 D/SignalingClient( 2940): WebSocket connected successfully
+12-30 20:50:44.775 D/SignalingClient( 2940): Message: {"busy":false,"message":"Server is available. You can make calls now","type":"SERVER_STATUS"}
+12-30 20:50:44.908 D/MainActivity( 2940): Connection state changed: true
+12-30 20:50:44.915 D/MainActivity( 2940): Connected to 192.168.92.199
+12-30 20:50:46.277 D/CallActivity( 2940): Call state updated to: IDLE
+12-30 20:50:46.282 D/CallActivity( 2940): Call state updated to: DIALING
+12-30 20:50:46.284 D/CallController( 2940): Initiating call to 0332 5429638
+12-30 20:50:46.284 D/WebRTCClient( 2940): Initializing PeerConnectionFactory...
+12-30 20:50:46.716 D/WebRTCClient( 2940): PeerConnectionFactory initialized successfully
+12-30 20:50:46.751 D/WebRTCClient( 2940): Created audio source
+12-30 20:50:46.756 D/WebRTCClient( 2940): Added audio track to peer connection
+12-30 20:50:46.756 D/WebRTCClient( 2940): Audio setup completed successfully
+12-30 20:50:46.756 D/WebRTCClient( 2940): PeerConnection created successfully
+12-30 20:50:46.804 D/SignalingClient( 2940): Message: {"accepted":true,"type":"CALL_RESPONSE"}
+12-30 20:50:47.715 D/SignalingClient( 2940): Message: {"sdp":"v\u003d0\r\no\u003d- 1029599927239863189 2 IN IP4 127.0.0.1\r\ns\u003d-\r\nt\u003d0 0\r\na\u003dgroup:BUNDLE 0\r\na\u003dextmap-allow-mixed\r\na\u003dmsid-semantic: WMS audio_stream\r\nm\u003daudio 9 UDP/TLS/RTP/SAVPF 111 63 9 102 0 8 13 110 126\r\nc\u003dIN IP4 0.0.0.0\r\na\u003drtcp:9 IN IP4 0.0.0.0\r\na\u003dice-ufrag:LHhh\r\na\u003dice-pwd:k8BwQ0rKEMJkF5ovHMn9NYma\r\na\u003dice-options:trickle renomination\r\na\u003dfingerprint:sha-256 2A:63:F8:1C:2E:AF:44:78:3E:2B:F7:14:9E:97:C5:EC:8F:2B:37:F1:F2:98:78:2C:A0:56:23:8C:F2:78:63:DC\r\na\u003dsetup:active\r\na\u003dmid:0\r\na\u003dextmap:1 urn:ietf:params:rtp-hdrext:ssrc-audio-level\r\na\u003dextmap:2 http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time\r\na\u003dextmap:3 http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01\r\na\u003dextmap:4 urn:ietf:params:rtp-hdrext:sdes:mid\r\na\u003dsendrecv\r\na\u003dmsid:audio_stream audio_track\r\na\u003drtcp-mux\r\na\u003drtpmap:111 opus/48000/2\r\na\u003drtcp-fb:111 transport-cc\r\na\u003dfmtp:111 minptime\u003d10;useinbandfec\u003d1\r\na\u003drtpmap:63 red/48000/2\r\na\u003dfmtp:63 111/111\r\na\u003drtpmap:9 G722/8000\r\na\u003drtpmap:102 ILBC/8000\r\na\u003drtpmap:0 PCMU/8000\r\na\u003drtpmap:8 PCMA/8000\r\na\u003drtpmap:13 CN/8000\r\na\u003drtpmap:110 telephone-event/48000\r\na\u003drtpmap:126 telephone-event/8000\r\na\u003dssrc:149274971 cname:SJ+44dw5VJm35Dyq\r\n","type":"ANSWER"}
+12-30 20:50:59.708 D/CallActivity( 2940): Call state updated to: DISCONNECTED
+12-30 20:50:59.708 D/CallActivity( 2940): Call DISCONNECTED, finishing activity

@@ -38,7 +38,36 @@
         android:layout_height="wrap_content"
         android:text="Call Status: IDLE"
         android:textSize="16sp"
-        android:layout_marginBottom="32dp" />
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Incoming Call Forwarding:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <RadioGroup
+        android:id="@+id/rgForwardingMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <RadioButton
+            android:id="@+id/rbSimForward"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Answer on server (SIM)"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbClientForward"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forward to connected client" />
+
+    </RadioGroup>
 
     <Button
         android:id="@+id/btnStartServer"

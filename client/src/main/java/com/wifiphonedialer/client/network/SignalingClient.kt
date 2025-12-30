@@ -2,8 +2,11 @@ package com.wifiphonedialer.client.network
 
 import com.wifiphonedialer.common.models.SignalingMessage
 import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharedFlow
+import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asSharedFlow
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.GlobalScope
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.Dispatchers
@@ -14,33 +17,47 @@ import java.util.concurrent.TimeUnit
 class SignalingClient {
 
     private var webSocket: WebSocket? = null
+    private var pingJob: kotlinx.coroutines.Job? = null
+
     private val client = OkHttpClient.Builder()
-        .connectTimeout(10, TimeUnit.SECONDS)
-        .readTimeout(30, TimeUnit.SECONDS)
-        .writeTimeout(30, TimeUnit.SECONDS)
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(0, TimeUnit.SECONDS) // No timeout for reading
+        .writeTimeout(15, TimeUnit.SECONDS)
+        .pingInterval(3, TimeUnit.SECONDS) // Send ping every 3 seconds to prevent server timeout
+        .retryOnConnectionFailure(true)
         .build()
 
     private val _messages = MutableSharedFlow<SignalingMessage>()
     val messages: SharedFlow<SignalingMessage> = _messages.asSharedFlow()
 
-    private val _connectionState = MutableSharedFlow<Boolean>()
-    val connectionState: SharedFlow<Boolean> = _connectionState.asSharedFlow()
+    private val _connectionState = MutableStateFlow(false)
+    val connectionState: StateFlow<Boolean> = _connectionState.asStateFlow()
 
     fun connect(serverIp: String, port: Int) {
+        // Don't reconnect if already connected
+        if (_connectionState.value && webSocket != null) {
+            println("Already connected, skipping reconnect")
+            return
+        }
+
+        // Close existing connection if any
+        disconnect()
+
+        println("Connecting to ws://$serverIp:$port/signaling")
         val request = Request.Builder()
             .url("ws://$serverIp:$port/signaling")
             .build()
 
         val listener = object : WebSocketListener() {
             override fun onOpen(webSocket: WebSocket, response: Response) {
-                println("WebSocket connected")
-                GlobalScope.launch(Dispatchers.IO) {
-                    _connectionState.emit(true)
-                }
+                println("✓ WebSocket CONNECTED to $serverIp:$port")
+                android.util.Log.d("SignalingClient", "WebSocket connected successfully")
+                _connectionState.value = true
             }
 
             override fun onMessage(webSocket: WebSocket, text: String) {
-                println("Message received: $text")
+                println("← Message received: $text")
+                android.util.Log.d("SignalingClient", "Message: $text")
                 val message = SignalingMessage.fromJson(text)
                 message?.let {
                     GlobalScope.launch(Dispatchers.IO) {
@@ -50,25 +67,28 @@ class SignalingClient {
             }
 
             override fun onMessage(webSocket: WebSocket, bytes: ByteString) {
+                println("← Binary message received (${bytes.size} bytes)")
                 onMessage(webSocket, bytes.utf8())
             }
 
             override fun onClosing(webSocket: WebSocket, code: Int, reason: String) {
+                println("⚠ WebSocket CLOSING: code=$code reason=$reason")
+                android.util.Log.w("SignalingClient", "WebSocket closing: $code - $reason")
                 webSocket.close(1000, null)
+                _connectionState.value = false
             }
 
             override fun onClosed(webSocket: WebSocket, code: Int, reason: String) {
-                println("WebSocket closed: $code - $reason")
-                GlobalScope.launch(Dispatchers.IO) {
-                    _connectionState.emit(false)
-                }
+                println("✗ WebSocket CLOSED: code=$code reason=$reason")
+                android.util.Log.e("SignalingClient", "WebSocket closed: $code - $reason")
+                _connectionState.value = false
             }
 
             override fun onFailure(webSocket: WebSocket, t: Throwable, response: Response?) {
-                println("WebSocket error: ${t.message}")
-                GlobalScope.launch(Dispatchers.IO) {
-                    _connectionState.emit(false)
-                }
+                println("✗ WebSocket FAILURE: ${t.message}")
+                android.util.Log.e("SignalingClient", "WebSocket failed: ${t.message}", t)
+                t.printStackTrace()
+                _connectionState.value = false
             }
         }
 
@@ -81,11 +101,16 @@ class SignalingClient {
     }
 
     fun disconnect() {
-        webSocket?.close(1000, "Client disconnected")
+        try {
+            webSocket?.close(1000, "Client disconnected")
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
         webSocket = null
+        _connectionState.value = false
     }
 
     fun isConnected(): Boolean {
-        return webSocket != null
+        return webSocket != null && _connectionState.value
     }
 }
